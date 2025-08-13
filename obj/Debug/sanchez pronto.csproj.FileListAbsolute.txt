@@ -1,0 +1,20 @@
+C:\Users\Usuario\Desktop\TESTE SANCHEZ\sanchez pronto\bin\Debug\sanchez pronto.exe.config
+C:\Users\Usuario\Desktop\TESTE SANCHEZ\sanchez pronto\bin\Debug\sanchez pronto.exe
+C:\Users\Usuario\Desktop\TESTE SANCHEZ\sanchez pronto\bin\Debug\sanchez pronto.pdb
+C:\Users\Usuario\Desktop\TESTE SANCHEZ\sanchez pronto\bin\Debug\EntityFramework.dll
+C:\Users\Usuario\Desktop\TESTE SANCHEZ\sanchez pronto\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\Usuario\Desktop\TESTE SANCHEZ\sanchez pronto\bin\Debug\System.Data.SQLite.dll
+C:\Users\Usuario\Desktop\TESTE SANCHEZ\sanchez pronto\bin\Debug\System.Data.SQLite.EF6.dll
+C:\Users\Usuario\Desktop\TESTE SANCHEZ\sanchez pronto\bin\Debug\System.Data.SQLite.Linq.dll
+C:\Users\Usuario\Desktop\TESTE SANCHEZ\sanchez pronto\bin\Debug\EntityFramework.xml
+C:\Users\Usuario\Desktop\TESTE SANCHEZ\sanchez pronto\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\Usuario\Desktop\TESTE SANCHEZ\sanchez pronto\bin\Debug\System.Data.SQLite.xml
+C:\Users\Usuario\Desktop\TESTE SANCHEZ\sanchez pronto\obj\Debug\sanchez pronto.csproj.AssemblyReference.cache
+C:\Users\Usuario\Desktop\TESTE SANCHEZ\sanchez pronto\obj\Debug\SanchezPronto.Form1.resources
+C:\Users\Usuario\Desktop\TESTE SANCHEZ\sanchez pronto\obj\Debug\sanchez_pronto.Properties.Resources.resources
+C:\Users\Usuario\Desktop\TESTE SANCHEZ\sanchez pronto\obj\Debug\sanchez pronto.csproj.GenerateResource.cache
+C:\Users\Usuario\Desktop\TESTE SANCHEZ\sanchez pronto\obj\Debug\sanchez pronto.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\Desktop\TESTE SANCHEZ\sanchez pronto\obj\Debug\sanchez .ED844298.Up2Date
+C:\Users\Usuario\Desktop\TESTE SANCHEZ\sanchez pronto\obj\Debug\sanchez pronto.exe
+C:\Users\Usuario\Desktop\TESTE SANCHEZ\sanchez pronto\obj\Debug\sanchez pronto.pdb
+C:\Users\Usuario\Desktop\TESTE SANCHEZ\sanchez pronto\obj\Debug\sanchez pronto.exe.config
