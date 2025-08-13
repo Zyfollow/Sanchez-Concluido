@@ -3,28 +3,28 @@
   "WorkspaceRootPath": "C:\\Users\\Usuario\\Desktop\\TESTE SANCHEZ\\sanchez pronto\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{826774AA-5E7A-4093-BA35-C9E26D006318}|sanchez pronto.csproj|C:\\Users\\Usuario\\Desktop\\TESTE SANCHEZ\\sanchez pronto\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{826774AA-5E7A-4093-BA35-C9E26D006318}|sanchez pronto.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{826774AA-5E7A-4093-BA35-C9E26D006318}|sanchez pronto.csproj|C:\\Users\\Usuario\\Desktop\\TESTE SANCHEZ\\sanchez pronto\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{826774AA-5E7A-4093-BA35-C9E26D006318}|sanchez pronto.csproj|solutionrelative:product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{826774AA-5E7A-4093-BA35-C9E26D006318}|sanchez pronto.csproj|C:\\Users\\Usuario\\Desktop\\TESTE SANCHEZ\\sanchez pronto\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{826774AA-5E7A-4093-BA35-C9E26D006318}|sanchez pronto.csproj|solutionrelative:form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{826774AA-5E7A-4093-BA35-C9E26D006318}|sanchez pronto.csproj|C:\\Users\\Usuario\\Desktop\\TESTE SANCHEZ\\sanchez pronto\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{826774AA-5E7A-4093-BA35-C9E26D006318}|sanchez pronto.csproj|c:\\users\\usuario\\desktop\\teste sanchez\\sanchez pronto\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{826774AA-5E7A-4093-BA35-C9E26D006318}|sanchez pronto.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{826774AA-5E7A-4093-BA35-C9E26D006318}|sanchez pronto.csproj|C:\\Users\\Usuario\\Desktop\\TESTE SANCHEZ\\sanchez pronto\\productmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{826774AA-5E7A-4093-BA35-C9E26D006318}|sanchez pronto.csproj|solutionrelative:productmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{826774AA-5E7A-4093-BA35-C9E26D006318}|sanchez pronto.csproj|C:\\Users\\Usuario\\Desktop\\TESTE SANCHEZ\\sanchez pronto\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{826774AA-5E7A-4093-BA35-C9E26D006318}|sanchez pronto.csproj|solutionrelative:product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{826774AA-5E7A-4093-BA35-C9E26D006318}|sanchez pronto.csproj|C:\\Users\\Usuario\\Desktop\\TESTE SANCHEZ\\sanchez pronto\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{826774AA-5E7A-4093-BA35-C9E26D006318}|sanchez pronto.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{826774AA-5E7A-4093-BA35-C9E26D006318}|sanchez pronto.csproj|C:\\Users\\Usuario\\Desktop\\TESTE SANCHEZ\\sanchez pronto\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{826774AA-5E7A-4093-BA35-C9E26D006318}|sanchez pronto.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{826774AA-5E7A-4093-BA35-C9E26D006318}|sanchez pronto.csproj|C:\\Users\\Usuario\\Desktop\\TESTE SANCHEZ\\sanchez pronto\\productmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{826774AA-5E7A-4093-BA35-C9E26D006318}|sanchez pronto.csproj|solutionrelative:productmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -34,7 +34,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 5,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Document",
@@ -55,7 +55,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 5,
               "Title": "ProductManager.cs",
               "DocumentMoniker": "C:\\Users\\Usuario\\Desktop\\TESTE SANCHEZ\\sanchez pronto\\ProductManager.cs",
               "RelativeDocumentMoniker": "ProductManager.cs",
@@ -68,13 +68,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 0,
               "Title": "Product.cs",
               "DocumentMoniker": "C:\\Users\\Usuario\\Desktop\\TESTE SANCHEZ\\sanchez pronto\\Product.cs",
               "RelativeDocumentMoniker": "Product.cs",
               "ToolTip": "C:\\Users\\Usuario\\Desktop\\TESTE SANCHEZ\\sanchez pronto\\Product.cs",
               "RelativeToolTip": "Product.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAgwB8AAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-08-12T01:44:40.786Z",
               "EditorCaption": ""
@@ -94,20 +94,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 3,
               "Title": "Form1.cs",
               "DocumentMoniker": "C:\\Users\\Usuario\\Desktop\\TESTE SANCHEZ\\sanchez pronto\\Form1.cs",
               "RelativeDocumentMoniker": "Form1.cs",
               "ToolTip": "C:\\Users\\Usuario\\Desktop\\TESTE SANCHEZ\\sanchez pronto\\Form1.cs",
               "RelativeToolTip": "Form1.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAAEwAAAAAAAAAAADwv20AAAAwAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-08-11T17:00:30.885Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 4,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\Usuario\\Desktop\\TESTE SANCHEZ\\sanchez pronto\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
